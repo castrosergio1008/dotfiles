@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "overlord",
+  "instructions": ["AGENTS.md"]
+}
